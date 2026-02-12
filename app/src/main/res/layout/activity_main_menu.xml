@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#424242"
+    android:padding="32dp">
+
+    <TextView
+        android:text="Selamat Datang Di"
+        android:textSize="28sp"
+        android:textColor="#ffff"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp" />
+    <TextView
+        android:text="Memory Card Game"
+        android:textSize="28sp"
+        android:textColor="#ffff"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp" />
+
+    <TextView
+        android:id="@+id/tvHighScore"
+        android:text="Skor Tertinggi: 0"
+        android:textSize="18sp"
+        android:textColor="#ffffff"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp" />
+
+
+    <Button
+        android:id="@+id/btnPlay"
+        android:text="Mulai"
+        android:backgroundTint="#B00020"
+        android:textColor="#FFFFFF"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnExit"
+        android:text="Keluar"
+        android:backgroundTint="#000678"
+        android:textColor="#FFFFFF"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content" />
+</LinearLayout>
